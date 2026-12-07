@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "instagram": {
+      "command": "/home/ghost/.nvm/versions/node/v22.23.3/bin/node",
+      "args": [
+        "/home/ghost/Mywork/instagram-mcp/dist/index.js"
+      ],
+      "cwd": "/home/ghost/Mywork/instagram-mcp",
+      "env": {
+        "MCP_TRANSPORT": "stdio"
+      }
+    }
+  }
+}

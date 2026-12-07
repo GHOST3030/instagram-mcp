@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment & secrets (NEVER commit)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Runtime data & token storage
+.data/
+data/
+tokens.json
+*.enc.json
+*.pid
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Coverage & test artifacts
+coverage/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
